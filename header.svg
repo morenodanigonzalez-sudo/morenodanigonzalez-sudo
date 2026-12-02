@@ -1,3 +1,4 @@
+
 <svg viewBox="0 0 800 220" width="800" height="220" xmlns="http://w3.org">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -12,126 +13,83 @@
       <stop offset="100%" stop-color="#1de9b6" />
     </linearGradient>
 
-    <linearGradient id="matrixFade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00ff88" stop-opacity="0.1" />
-      <stop offset="70%" stop-color="#00d2ff" stop-opacity="0.65" />
-      <stop offset="100%" stop-color="#00ff88" stop-opacity="0.95" />
-    </linearGradient>
-
     <clipPath id="cardClip">
       <rect width="800" height="220" rx="14" ry="14" />
     </clipPath>
 
     <clipPath id="typingClip">
-      <rect x="240" y="120" width="320" height="35">
+      <rect x="240" y="118" width="320" height="35">
         <animate attributeName="width" from="0" to="320" dur="2.5s" fill="freeze" />
       </rect>
     </clipPath>
   </defs>
 
-  <style>
-    @keyframes rainSlow {
-      0% { transform: translateY(-220px); }
-      100% { transform: translateY(220px); }
-    }
-    @keyframes rainMed {
-      0% { transform: translateY(-220px); }
-      100% { transform: translateY(220px); }
-    }
-    @keyframes rainFast {
-      0% { transform: translateY(-220px); }
-      100% { transform: translateY(220px); }
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-    @keyframes blink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-
-    .matrix-col {
-      font-family: "Courier New", Courier, monospace;
-      font-size: 13px;
-      font-weight: bold;
-      fill: url(#matrixFade);
-      writing-mode: vertical-rl;
-      text-orientation: upright;
-      letter-spacing: 3px;
-    }
-
-    .s1 { animation: rainSlow 9s linear infinite; opacity: 0.35; }
-    .s2 { animation: rainMed 6.5s linear infinite; animation-delay: -2s; opacity: 0.55; }
-    .s3 { animation: rainFast 4.8s linear infinite; animation-delay: -3.5s; opacity: 0.45; }
-    .s4 { animation: rainSlow 8s linear infinite; animation-delay: -5s; opacity: 0.3; }
-    .s5 { animation: rainMed 6s linear infinite; animation-delay: -1s; opacity: 0.5; }
-
-    .title-group {
-      animation: float 4s ease-in-out infinite;
-    }
-
-    .title-text {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 35px;
-      font-weight: 800;
-      fill: url(#titleGrad);
-    }
-
-    .subtitle-text {
-      font-family: "Courier New", Courier, monospace;
-      font-size: 18px;
-      font-weight: 600;
-      fill: #6ee7b7;
-      letter-spacing: 1px;
-    }
-
-    .cursor {
-      fill: #00d2ff;
-      animation: blink 0.8s infinite;
-    }
-  </style>
-
   <g clip-path="url(#cardClip)">
     <!-- Fondo base -->
     <rect width="800" height="220" fill="url(#bgGrad)" />
 
-    <!-- Lluvia Matrix -->
-    <g>
-      <text x="30" y="0" class="matrix-col s1">1011001010110100101</text>
-      <text x="75" y="0" class="matrix-col s3">0100111010010110100</text>
-      <text x="120" y="0" class="matrix-col s2">1101010011010011010</text>
-      <text x="165" y="0" class="matrix-col s4">0010110101001101001</text>
-      <text x="210" y="0" class="matrix-col s5">1011010010110100110</text>
-      <text x="255" y="0" class="matrix-col s1">0110101100101011010</text>
-      <text x="300" y="0" class="matrix-col s3">1001011010110100101</text>
-      <text x="345" y="0" class="matrix-col s2">0101100101101001101</text>
-      <text x="390" y="0" class="matrix-col s4">1100101101001011010</text>
-      <text x="435" y="0" class="matrix-col s5">0011010010110101100</text>
-      <text x="480" y="0" class="matrix-col s1">1010110100110100101</text>
-      <text x="525" y="0" class="matrix-col s3">0110010110100110101</text>
-      <text x="570" y="0" class="matrix-col s2">1001101010010110100</text>
-      <text x="615" y="0" class="matrix-col s4">0101001101011001011</text>
-      <text x="660" y="0" class="matrix-col s5">1101011001010110100</text>
-      <text x="705" y="0" class="matrix-col s1">0010110101101001011</text>
-      <text x="750" y="0" class="matrix-col s3">1011001010110100110</text>
-      <text x="785" y="0" class="matrix-col s2">0100110101001101001</text>
+    <!-- Lluvia Matrix (columnas verticales compatibles con GitHub) -->
+    <g font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle">
+      <g fill="#00ff88" opacity="0.35">
+        <text x="45" y="25">1</text><text x="45" y="45">0</text><text x="45" y="65">1</text><text x="45" y="85">1</text><text x="45" y="105">0</text><text x="45" y="125">1</text><text x="45" y="145">0</text><text x="45" y="165">0</text><text x="45" y="185">1</text><text x="45" y="205">1</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="7s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00d2ff" opacity="0.45">
+        <text x="115" y="25">0</text><text x="115" y="45">1</text><text x="115" y="65">0</text><text x="115" y="85">0</text><text x="115" y="105">1</text><text x="115" y="125">1</text><text x="115" y="145">0</text><text x="115" y="165">1</text><text x="115" y="185">0</text><text x="115" y="205">1</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="5.2s" begin="-1.5s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00ff88" opacity="0.3">
+        <text x="185" y="25">1</text><text x="185" y="45">1</text><text x="185" y="65">0</text><text x="185" y="85">1</text><text x="185" y="105">0</text><text x="185" y="125">0</text><text x="185" y="145">1</text><text x="185" y="165">1</text><text x="185" y="185">0</text><text x="185" y="205">0</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="8.5s" begin="-3s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00d2ff" opacity="0.4">
+        <text x="255" y="25">0</text><text x="255" y="45">0</text><text x="255" y="65">1</text><text x="255" y="85">0</text><text x="255" y="105">1</text><text x="255" y="125">1</text><text x="255" y="145">0</text><text x="255" y="165">0</text><text x="255" y="185">1</text><text x="255" y="205">1</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="6s" begin="-2s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00ff88" opacity="0.35">
+        <text x="325" y="25">1</text><text x="325" y="45">0</text><text x="325" y="65">0</text><text x="325" y="85">1</text><text x="325" y="105">1</text><text x="325" y="125">0</text><text x="325" y="145">1</text><text x="325" y="165">0</text><text x="325" y="185">1</text><text x="325" y="205">0</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="7.5s" begin="-4s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00d2ff" opacity="0.35">
+        <text x="475" y="25">0</text><text x="475" y="45">1</text><text x="475" y="65">1</text><text x="475" y="85">0</text><text x="475" y="105">0</text><text x="475" y="125">1</text><text x="475" y="145">0</text><text x="475" y="165">1</text><text x="475" y="185">1</text><text x="475" y="205">0</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="6.8s" begin="-1s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00ff88" opacity="0.45">
+        <text x="545" y="25">1</text><text x="545" y="45">0</text><text x="545" y="65">1</text><text x="545" y="85">0</text><text x="545" y="105">1</text><text x="545" y="125">0</text><text x="545" y="145">1</text><text x="545" y="165">1</text><text x="545" y="185">0</text><text x="545" y="205">1</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="5.5s" begin="-3.2s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00d2ff" opacity="0.3">
+        <text x="615" y="25">0</text><text x="615" y="45">1</text><text x="615" y="65">0</text><text x="615" y="85">1</text><text x="615" y="105">1</text><text x="615" y="125">0</text><text x="615" y="145">0</text><text x="615" y="165">1</text><text x="615" y="185">0</text><text x="615" y="205">1</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="8s" begin="-2.5s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00ff88" opacity="0.4">
+        <text x="685" y="25">1</text><text x="685" y="45">1</text><text x="685" y="65">0</text><text x="685" y="85">0</text><text x="685" y="105">1</text><text x="685" y="125">0</text><text x="685" y="145">1</text><text x="685" y="165">0</text><text x="685" y="185">1</text><text x="685" y="205">0</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="6.2s" begin="-4.5s" repeatCount="indefinite" />
+      </g>
+      <g fill="#00d2ff" opacity="0.35">
+        <text x="755" y="25">0</text><text x="755" y="45">0</text><text x="755" y="65">1</text><text x="755" y="85">1</text><text x="755" y="105">0</text><text x="755" y="125">1</text><text x="755" y="145">0</text><text x="755" y="165">1</text><text x="755" y="185">0</text><text x="755" y="205">1</text>
+        <animateTransform attributeName="transform" type="translate" from="0 -220" to="0 220" dur="7.2s" begin="-1.8s" repeatCount="indefinite" />
+      </g>
     </g>
 
-    <!-- Viñeta oscura central para legibilidad -->
+    <!-- Viñeta central -->
     <rect x="110" y="38" width="580" height="144" rx="12" fill="#041017" fill-opacity="0.82" stroke="#0e7490" stroke-width="1" stroke-opacity="0.5" />
 
-    <!-- Título principal -->
-    <g class="title-group">
-      <text x="400" y="98" text-anchor="middle" class="title-text">¡Hola! Soy Daniel Moreno 👋</text>
+    <!-- Título principal con flotación -->
+    <g>
+      <text x="400" y="98" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="url(#titleGrad)">¡Hola! Soy Daniel Moreno 👋</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="4s" repeatCount="indefinite" />
     </g>
 
-    <!-- Subtítulo animado 100% SVG -->
+    <!-- Subtítulo animado -->
     <g clip-path="url(#typingClip)">
-      <text x="400" y="142" text-anchor="middle" class="subtitle-text">Desarrollador Full Stack</text>
+      <text x="400" y="142" text-anchor="middle" font-family="monospace" font-size="18" font-weight="bold" fill="#6ee7b7" letter-spacing="1">Desarrollador Full Stack</text>
     </g>
-    <rect x="546" y="125" width="2.5" height="20" class="cursor">
+
+    <!-- Cursor parpadeante -->
+    <rect x="546" y="125" width="2.5" height="20" fill="#00d2ff">
       <animate attributeName="x" from="254" to="546" dur="2.5s" fill="freeze" />
+      <animate attributeName="opacity" values="1;0;1" dur="0.8s" repeatCount="indefinite" />
     </rect>
   </g>
 
