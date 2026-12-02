@@ -1,0 +1,140 @@
+<svg fill="none" viewBox="0 0 800 220" width="800" height="220" xmlns="http://w3.org">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05131f" />
+      <stop offset="50%" stop-color="#071f24" />
+      <stop offset="100%" stop-color="#041914" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d2ff" />
+      <stop offset="50%" stop-color="#00e676" />
+      <stop offset="100%" stop-color="#1de9b6" />
+    </linearGradient>
+
+    <linearGradient id="matrixFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0.1" />
+      <stop offset="70%" stop-color="#00d2ff" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#00ff88" stop-opacity="0.95" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect width="800" height="220" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes rainSlow {
+      0% { transform: translateY(-220px); }
+      100% { transform: translateY(220px); }
+    }
+    @keyframes rainMed {
+      0% { transform: translateY(-220px); }
+      100% { transform: translateY(220px); }
+    }
+    @keyframes rainFast {
+      0% { transform: translateY(-220px); }
+      100% { transform: translateY(220px); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    .matrix-col {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      font-weight: bold;
+      fill: url(#matrixFade);
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      letter-spacing: 3px;
+    }
+
+    .s1 { animation: rainSlow 9s linear infinite; opacity: 0.35; }
+    .s2 { animation: rainMed 6.5s linear infinite; animation-delay: -2s; opacity: 0.55; }
+    .s3 { animation: rainFast 4.8s linear infinite; animation-delay: -3.5s; opacity: 0.45; }
+    .s4 { animation: rainSlow 8s linear infinite; animation-delay: -5s; opacity: 0.3; }
+    .s5 { animation: rainMed 6s linear infinite; animation-delay: -1s; opacity: 0.5; }
+
+    .title-group {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .title-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      fill: url(#titleGrad);
+    }
+
+    .subtitle-box {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 17px;
+      font-weight: 600;
+      color: #6ee7b7;
+      overflow: hidden;
+      white-space: nowrap;
+      border-right: 2px solid #00d2ff;
+      margin: 0 auto;
+      letter-spacing: 1px;
+      animation: 
+        typing 2.8s steps(25, end),
+        blink 0.75s step-end infinite;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Fondo base -->
+    <rect width="800" height="220" fill="url(#bgGrad)" />
+
+    <!-- Lluvia Matrix (bucle continuo) -->
+    <g>
+      <text x="30" y="0" class="matrix-col s1">1011001010110100101</text>
+      <text x="75" y="0" class="matrix-col s3">0100111010010110100</text>
+      <text x="120" y="0" class="matrix-col s2">1101010011010011010</text>
+      <text x="165" y="0" class="matrix-col s4">0010110101001101001</text>
+      <text x="210" y="0" class="matrix-col s5">1011010010110100110</text>
+      <text x="255" y="0" class="matrix-col s1">0110101100101011010</text>
+      <text x="300" y="0" class="matrix-col s3">1001011010110100101</text>
+      <text x="345" y="0" class="matrix-col s2">0101100101101001101</text>
+      <text x="390" y="0" class="matrix-col s4">1100101101001011010</text>
+      <text x="435" y="0" class="matrix-col s5">0011010010110101100</text>
+      <text x="480" y="0" class="matrix-col s1">1010110100110100101</text>
+      <text x="525" y="0" class="matrix-col s3">0110010110100110101</text>
+      <text x="570" y="0" class="matrix-col s2">1001101010010110100</text>
+      <text x="615" y="0" class="matrix-col s4">0101001101011001011</text>
+      <text x="660" y="0" class="matrix-col s5">1101011001010110100</text>
+      <text x="705" y="0" class="matrix-col s1">0010110101101001011</text>
+      <text x="750" y="0" class="matrix-col s3">1011001010110100110</text>
+      <text x="785" y="0" class="matrix-col s2">0100110101001101001</text>
+    </g>
+
+    <!-- Viñeta oscura central para legibilidad -->
+    <rect x="110" y="38" width="580" height="144" rx="12" fill="#041017" fill-opacity="0.78" stroke="#0e7490" stroke-width="1" stroke-opacity="0.5" />
+
+    <!-- Título principal -->
+    <g class="title-group">
+      <text x="400" y="98" text-anchor="middle" class="title-text">¡Hola! Soy Daniel Moreno 👋</text>
+    </g>
+
+    <!-- Subtítulo animado -->
+    <foreignObject x="200" y="122" width="400" height="40">
+      <div xmlns="http://w3.org" style="display: flex; justify-content: center;">
+        <div style="display: inline-block;">
+          <p class="subtitle-box">Desarrollador Full Stack</p>
+        </div>
+      </div>
+    </foreignObject>
+  </g>
+
+  <!-- Borde exterior -->
+  <rect x="0.5" y="0.5" width="799" height="219" rx="13.5" ry="13.5" stroke="#10b981" stroke-opacity="0.4" />
+</svg>
