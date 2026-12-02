@@ -2,7 +2,7 @@
 Actualmente estoy estudiaando
 
 
-# 💻 Tech Stack:
+# 💻 Tech Stack: c#
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=morenodanigonzalez-sudo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
