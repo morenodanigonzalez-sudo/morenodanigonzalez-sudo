@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://demolab.com" alt="Daniel Moreno" />
+  <img src="header.svg" alt="Daniel Moreno - Desarrollador Full Stack" width="100%" />
 </div>
 
 # 💫 About Me:
